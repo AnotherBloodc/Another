@@ -1,0 +1,19 @@
+{
+  "language": "auto",
+  "toolbarButtons": "both",
+  "enabled": false,
+  "keepActiveInView": true,
+  "collapseOthers": true,
+  "revealSubfolders": true,
+  "revealAncestors": false,
+  "expandedBefore": [],
+  "orders": {
+    "/": [
+      "我的模板文件夹",
+      "我叫李宏泽",
+      "我的办法多的是",
+      "我的常用配置",
+      "我的技能"
+    ]
+  }
+}
