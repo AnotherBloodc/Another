@@ -180,11 +180,16 @@
                   "version": 1,
                   "openTabs": [
                     {
-                      "tabId": "tab-1794503613932-1g4lo34",
-                      "conversationId": "conv-1794503843707-0ed5yey73"
+                      "tabId": "tab-1798387772070-f73xrpj",
+                      "conversationId": null,
+                      "draftModel": "deepseek:deepseek-account/deepseek-v4-pro",
+                      "providerId": "deepseek"
                     }
                   ],
-                  "activeTabId": "tab-1794503613932-1g4lo34"
+                  "activeTabId": "tab-1798387772070-f73xrpj",
+                  "expandedTitleTabIds": [
+                    "tab-1798387772070-f73xrpj"
+                  ]
                 }
               },
               "icon": "bot",

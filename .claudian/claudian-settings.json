@@ -81,7 +81,7 @@
         "device-fb31efbd6ea9aef38b40e7278f9ad9be6c077f423dfbe3bf74445a6b275ee2a6": "D:\\This\\DeepSeek Harness"
       },
       "environmentVariables": "",
-      "environmentHash": "runtime-input:v1:be12cc9628e387b550b1c629b1cadf35419a70d624211b1ccdbc567169bf2aa7",
+      "environmentHash": "runtime-input:v1:3e41c1cd23a3bf6e507235ec27794fa8127bb257d23887082302db6638c6c224",
       "visibleModels": [
         "deepseek:deepseek-account/deepseek-v4-pro",
         "deepseek:deepseek-account/deepseek-flash"
@@ -201,8 +201,12 @@
     "model": "deepseek:deepseek-account/deepseek-v4-pro"
   },
   "inlineEditModel": null,
-  "savedProviderModel": {},
-  "savedProviderEffort": {},
+  "savedProviderModel": {
+    "deepseek": "deepseek:deepseek-account/deepseek-v4-pro"
+  },
+  "savedProviderEffort": {
+    "deepseek": "high"
+  },
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {
     "claude": "manual",
